@@ -1,1 +1,14 @@
+# Build output
+/minicloud-api
+*.exe
+/bin/
+
+# Test and coverage output
 coverage.out
+*.test
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
