@@ -31,3 +31,12 @@ func TestValidate(t *testing.T) {
 		})
 	}
 }
+
+func TestUpdateValidate(t *testing.T) {
+	if err := (UpdateServerRequest{Name: "api-1"}).Validate(); err != nil {
+		t.Errorf("valid name: got %v, want nil", err)
+	}
+	if err := (UpdateServerRequest{Name: "API 1"}).Validate(); err == nil {
+		t.Error("invalid name: got nil, want error")
+	}
+}
