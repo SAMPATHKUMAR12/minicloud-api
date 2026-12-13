@@ -1,3 +1,3 @@
 module github.com/SAMPATHKUMAR12/minicloud-api
 
-go 1.27.5
+go 1.22
